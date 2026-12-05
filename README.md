@@ -1,11 +1,18 @@
-# TACTICAL // BD
+# TACTICAL-BD — Legacy Project
 
-**This project now lives at [gobdarmy](https://github.com/kashif-reza/gobdarmy) — live at https://gobdarmy.vercel.app**
+This repository is an archived pointer to the continuing project, now maintained in **[Go BD Army](https://github.com/kashif-reza/gobdarmy)**.
 
-The Bangladesh Tactical Forces Showcase web project — an interactive defence forces digital showcase and encyclopedia (ranks, uniforms, insignia, equipment, capabilities, careers and ISSB simulator).
+The original concept was an interactive educational showcase of Bangladesh's armed forces, covering public information about ranks, uniforms, insignia, equipment, careers, capabilities, and preparation resources.
 
-Please use the gobdarmy repository for all future work. This repository is kept only as a pointer; do not build here, or the project will exist in two places.
+## Current Development
 
----
+Please use the active repository for source code, issues, documentation, and future updates:
 
-Original note: repository initialization for the Bangladesh Tactical Forces Showcase web project. Project source synchronization from Lovable was in progress; further development there was paused pending Lovable usage limit restoration. Preview (Lovable, historical): https://id-preview--64b8b1ef-c917-4dd3-a4d5-5ae0cf42faec.lovable.app
+- **Active repository:** https://github.com/kashif-reza/gobdarmy
+- **Live project:** https://gobdarmy.vercel.app
+
+This repository is retained for project history and to prevent duplicate development across two repositories.
+
+## Author
+
+[Kashif Reza](https://github.com/kashif-reza)
